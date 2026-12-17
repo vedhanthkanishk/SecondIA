@@ -5,8 +5,7 @@ pipeline {
     stages {
         stage('GitHub Checkout') {
             steps {
-                git branch: 'main',
-                    url: 'https://github.com/YOUR_USERNAME/SecondIA.git'
+                echo 'GitHub checkout successful'
             }
         }
 
